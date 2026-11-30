@@ -1,0 +1,8 @@
+equipment,defaillances,arret_h,MTTR_h,MTBF_h,cumul_%
+Convoyeur à bande,46,18.956,0.412,23.066,27.433
+Pompe de pulpe,42,18.264,0.435,25.279,53.863
+Crible vibrant,32,11.098,0.347,33.403,69.925
+Vanne motorisée,28,8.711,0.311,38.26,82.531
+Hydrocyclone,19,6.611,0.348,56.494,92.099
+Capteur de niveau,12,4.268,0.356,89.644,98.275
+Broyeur,4,1.192,0.298,269.702,100.0
