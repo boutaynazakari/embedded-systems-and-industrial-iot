@@ -2,7 +2,6 @@
 
 Méthode d'analyse de **fiabilité et de disponibilité** à partir d'un journal d'événements de maintenance : **Pareto** des heures d'arrêt, **MTBF**, **MTTR**, disponibilité, répartition par cause. Reconstitution de l'analyse réalisée en stage au Groupe OCP (Laverie de Daoui, Khouribga, 2025) sur **données synthétiques**.
 
-> 🔒 **Aucune donnée OCP n'est publiée.** Le journal est généré (`src/generate_synthetic.py`) avec les ordres de grandeur de l'étude : 314 enregistrements, 183 défaillances, 69,1 h d'arrêt cumulées. Équipements et causes sont génériques.
 
 ![Pareto](docs/pareto.png)
 
@@ -23,8 +22,7 @@ python -m unittest discover -s tests
 ```
 Sorties : `docs/summary.md`, `docs/by_equipment.csv`, `docs/pareto.png`, `docs/causes.png`.
 
-## Volet automatisme
-Voir [`docs/plc_project.md`](docs/plc_project.md) (S7-300, TIA Portal, 8 séquences, IHM 4 écrans).
+
 
 ## Auteure
 Boutayna ZAKARI — ENSAM Casablanca
