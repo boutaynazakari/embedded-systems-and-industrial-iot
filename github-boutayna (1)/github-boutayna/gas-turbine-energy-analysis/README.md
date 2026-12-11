@@ -1,8 +1,5 @@
 # Analyse et prévision de la consommation des auxiliaires — centrale à turbines à gaz
 
-Pipeline Python d'analyse de données de production et de consommation d'une centrale à turbines à gaz (3 x 100 MW) : nettoyage, tendances mensuelles, **prévision de la consommation journalière des auxiliaires** et comparaison de modèles. Méthodologie développée lors d'un stage à l'ONEE (Mohammedia, 2026) puis reconstituée ici sur **données synthétiques**.
-
-> 🔒 **Aucune donnée de l'ONEE n'est publiée.** Le jeu de données est généré (`src/generate_synthetic.py`) avec les mêmes ordres de grandeur (1 095 mesures, ~219 583 MWh/an). Brancher vos propres données au format décrit dans `data/README.md`.
 
 ![Tendances](docs/eda.png)
 ![Prévision](docs/forecast.png)
@@ -24,7 +21,6 @@ CSV -> data.clean (doublons, valeurs impossibles, aberrants par résidu robuste 
 | Random Forest | 0,126 | 0,155 | 3,36 |
 | Gradient Boosting | 0,123 | 0,153 | 3,35 |
 
-⚠️ **À interpréter avec prudence** : les données synthétiques sont générées par une relation presque linéaire, ce qui explique les très bonnes performances du modèle linéaire et l'écart modeste entre modèles. Ces chiffres valident le **pipeline**, pas la performance sur une vraie centrale ; sur données réelles, l'écart entre modèles sera différent et à mesurer avec la validation croisée temporelle fournie.
 
 ## Utilisation
 ```bash
